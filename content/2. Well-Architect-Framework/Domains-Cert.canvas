@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"type":"text","text":"Design High-Performing Architectures\n24%","id":"9c4ffcb45747ce12","x":-100,"y":-1971,"width":340,"height":60,"color":"5"},
+		{"type":"text","text":"Design Resilient Architectures\n26%","id":"b99ae762f7604e37","x":-420,"y":-1971,"width":280,"height":60,"color":"6"},
+		{"type":"text","text":"Design Secure Architectures\n30%","id":"d7581bb634b01f2f","x":-760,"y":-1971,"width":300,"height":60},
+		{"type":"text","text":"Design Cost-Optimized Architectures\n20%","id":"6d60f72786e49f6f","x":340,"y":-1971,"width":380,"height":60,"color":"1"},
+		{"type":"file","file":"2. Well-Architect-Framework/Domains.md","id":"d2971231864fa368","x":-500,"y":-2840,"width":840,"height":680}
+	],
+	"edges":[
+		{"id":"b3e85d85dd3f68fa","fromNode":"d2971231864fa368","fromSide":"bottom","toNode":"d7581bb634b01f2f","toSide":"top"},
+		{"id":"e40ae58871c168c8","fromNode":"d2971231864fa368","fromSide":"bottom","toNode":"b99ae762f7604e37","toSide":"top"},
+		{"id":"0cd9d03916660baa","fromNode":"d2971231864fa368","fromSide":"bottom","toNode":"9c4ffcb45747ce12","toSide":"top"},
+		{"id":"281312579e5eef68","fromNode":"d2971231864fa368","fromSide":"bottom","toNode":"6d60f72786e49f6f","toSide":"top"}
+	]
+}

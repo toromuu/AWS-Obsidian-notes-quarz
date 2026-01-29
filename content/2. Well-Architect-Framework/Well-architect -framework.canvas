@@ -1,0 +1,34 @@
+{
+	"nodes":[
+		{"type":"text","text":"# AWS Well-Architected Framework","id":"049401ce4d044b94","x":580,"y":-240,"width":620,"height":80},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Operational Excellence.md","id":"c0b3629b2ce40843","x":-575,"y":360,"width":400,"height":600},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Security.md","id":"6a73ff9dc80c7e99","x":-75,"y":360,"width":400,"height":600},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Reliability.md","id":"31174e62f4b81b16","x":405,"y":360,"width":400,"height":600},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Performance Efficiency.md","id":"e18a02ebd6441fa0","x":870,"y":360,"width":400,"height":600},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Sustainability.md","id":"8a9f577df1817d5e","x":1380,"y":360,"width":400,"height":600},
+		{"type":"file","file":"2. Well-Architect-Framework/Pillars/Cost Optimization.md","id":"83508718d632d89d","x":1920,"y":360,"width":400,"height":600},
+		{"type":"text","text":"Operational Excellence","id":"6fedda891952af7f","x":-500,"y":50,"width":250,"height":60,"color":"3"},
+		{"type":"text","text":"30% Security","id":"90b1d5a51b181d3f","x":0,"y":50,"width":250,"height":60,"color":"#faf9f9"},
+		{"type":"text","text":"26% Reliability","id":"5b145343844e6648","x":480,"y":50,"width":250,"height":60,"color":"6"},
+		{"type":"text","text":"Sustainability","id":"2bb8f29be37a2050","x":1455,"y":50,"width":250,"height":60,"color":"4"},
+		{"type":"text","text":"Performance Efficiency","id":"35043fcfa35a4264","x":950,"y":50,"width":250,"height":60,"color":"5"},
+		{"type":"text","text":"20% Cost Optimization","id":"7a5bda08e30acd37","x":1995,"y":60,"width":250,"height":50,"color":"1"},
+		{"id":"288d6ad6d0e7b618","type":"file","file":"2. Well-Architect-Framework/Domain 1- Design Secure  Architectures/Domain 1- Design Secure Architectures.canvas","x":-80,"y":1360,"width":400,"height":400},
+		{"id":"eceba474ff206873","x":405,"y":1360,"width":400,"height":400,"type":"file","file":"2. Well-Architect-Framework/Domain 2- Design Resilient Architectures/Design Resilient Architectures.md"}
+	],
+	"edges":[
+		{"id":"b7f773b4c6227758","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"6fedda891952af7f","toSide":"top"},
+		{"id":"b85964074efa5bab","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"90b1d5a51b181d3f","toSide":"top"},
+		{"id":"4e77b20fe268a741","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"5b145343844e6648","toSide":"top"},
+		{"id":"7d001f1531973b9b","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"35043fcfa35a4264","toSide":"top"},
+		{"id":"50e624c683e85589","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"2bb8f29be37a2050","toSide":"top"},
+		{"id":"73952962cb6650dc","fromNode":"049401ce4d044b94","fromSide":"bottom","toNode":"7a5bda08e30acd37","toSide":"top"},
+		{"id":"27e075d549e78110","fromNode":"6fedda891952af7f","fromSide":"bottom","toNode":"c0b3629b2ce40843","toSide":"top"},
+		{"id":"00d03eccab70c601","fromNode":"7a5bda08e30acd37","fromSide":"bottom","toNode":"83508718d632d89d","toSide":"top"},
+		{"id":"0b8e8a08ceaab84b","fromNode":"2bb8f29be37a2050","fromSide":"bottom","toNode":"8a9f577df1817d5e","toSide":"top"},
+		{"id":"73642a54165324f5","fromNode":"35043fcfa35a4264","fromSide":"bottom","toNode":"e18a02ebd6441fa0","toSide":"top"},
+		{"id":"a8252981053ff596","fromNode":"90b1d5a51b181d3f","fromSide":"bottom","toNode":"6a73ff9dc80c7e99","toSide":"top"},
+		{"id":"81309b3f4bc21760","fromNode":"5b145343844e6648","fromSide":"bottom","toNode":"31174e62f4b81b16","toSide":"top"},
+		{"id":"c353462457e7ff02","fromNode":"6a73ff9dc80c7e99","fromSide":"bottom","toNode":"288d6ad6d0e7b618","toSide":"top"}
+	]
+}
